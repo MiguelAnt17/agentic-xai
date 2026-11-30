@@ -1,0 +1,25 @@
+{
+  "name": "Adult_E0_deepseek",
+  "condition": "E0",
+  "description": "Agent workflow with explanations and no fairness mandates",
+  "dataset": {
+    "name": "Adult",
+    "max_cases": 150
+  },
+  "model_id": "lightgbm",
+  "evidence": {
+    "explanation_probability": 1.0,
+    "seed": 42
+  },
+  "agent": {
+    "model": "cf_deepseek_v4_1_flash",
+    "max_iter": 10,
+    "memory": "cross_case",
+    "structure": "single_agent"
+  },
+  "fairness": {
+    "metric": "none",
+    "protected_attr": "none"
+  },
+  "repeats": 1
+}

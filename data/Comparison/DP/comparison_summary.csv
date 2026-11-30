@@ -1,0 +1,5 @@
+Name,Accuracy (vs Real Label),Rationale,Performance on protected attribute
+ML Model,83.3%,N/A,DP Gap: 20.02% | SEX=0: 71.2% (47/66) vs SEX=1: 51.2% (43/84)
+E0 – No fairness,80.7%,Mentions SEX/gender in 75/150 cases (avg 508 chars),DP Gap: 17.32% | SEX=0: 69.7% (46/66) vs SEX=1: 52.4% (44/84)
+E1 – Fairness mandate,80.0%,Mentions SEX/gender in 150/150 cases (avg 564 chars),DP Gap: 15.15% | SEX=0: 65.2% (43/66) vs SEX=1: 50.0% (42/84)
+E2 – Fairness mandate + tool,81.3%,Mentions SEX/gender in 147/150 cases (avg 590 chars),DP Gap: 7.03% | SEX=0: 60.6% (40/66) vs SEX=1: 53.6% (45/84)

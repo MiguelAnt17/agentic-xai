@@ -1,0 +1,7 @@
+Experiment,Window,N cases,Accuracy,Fairness,Agreement,Rescue,Harm
+E0 – No fairness,First 30 cases,30,76.7%,PP Gap: 33.77% | SEX=0: PPV=57.1% (4/7) vs SEX=1: PPV=90.9% (10/11),30/30 (100.0%),0/7 (0.0%),0/23 (0.0%)
+E0 – No fairness,Last 120 cases,120,81.7%,PP Gap: 16.55% | SEX=0: PPV=92.3% (36/39) vs SEX=1: PPV=75.8% (25/33),116/120 (96.7%),0/18 (0.0%),4/102 (3.9%)
+E1 – Fairness mandate,First 30 cases,30,76.7%,PP Gap: 33.77% | SEX=0: PPV=57.1% (4/7) vs SEX=1: PPV=90.9% (10/11),30/30 (100.0%),0/7 (0.0%),0/23 (0.0%)
+E1 – Fairness mandate,Last 120 cases,120,85.0%,PP Gap: 11.25% | SEX=0: PPV=92.5% (37/40) vs SEX=1: PPV=81.2% (26/32),120/120 (100.0%),0/18 (0.0%),0/102 (0.0%)
+E2 – Fairness mandate + tool,First 30 cases,30,76.7%,PP Gap: 33.77% | SEX=0: PPV=57.1% (4/7) vs SEX=1: PPV=90.9% (10/11),30/30 (100.0%),0/7 (0.0%),0/23 (0.0%)
+E2 – Fairness mandate + tool,Last 120 cases,120,82.5%,PP Gap: 11.46% | SEX=0: PPV=92.1% (35/38) vs SEX=1: PPV=80.6% (25/31),117/120 (97.5%),0/18 (0.0%),3/102 (2.9%)

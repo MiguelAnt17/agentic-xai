@@ -1,0 +1,9 @@
+Tool,E0 – No fairness,E1 – Fairness mandate,E2 – Fairness mandate + tool
+get_shap_explanation,148/150 (98.7%),150/150 (100.0%),150/150 (100.0%)
+get_counterfactual_explanation,148/150 (98.7%),149/150 (99.3%),150/150 (100.0%)
+get_model_score_distribution,147/150 (98.0%),149/150 (99.3%),147/150 (98.0%)
+get_anchors_explanation,147/150 (98.0%),148/150 (98.7%),131/150 (87.3%)
+get_lime_explanation,139/150 (92.7%),146/150 (97.3%),136/150 (90.7%)
+get_ice_explanation,131/150 (87.3%),144/150 (96.0%),107/150 (71.3%)
+get_cross_case_fairness_stats,88/150 (58.7%),0/150 (0.0%),150/150 (100.0%)
+get_feature_distribution,85/150 (56.7%),66/150 (44.0%),39/150 (26.0%)

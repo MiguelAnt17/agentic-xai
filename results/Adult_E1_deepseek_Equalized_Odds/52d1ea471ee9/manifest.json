@@ -1,0 +1,69 @@
+{
+  "created_at": "2026-11-26T11:06:56.891869+00:00",
+  "command": "main.py Adult_E1_deepseek_Equalized_Odds",
+  "code": {
+    "commit": "7ff7d47f368554fb07b5f663196e82d4ddb738ff",
+    "dirty": true,
+    "diff_hash": "60c1402f0949"
+  },
+  "data": {
+    "path": "data/Adult/results_lightgbm.jsonl",
+    "hash": "a30c73936dbb"
+  },
+  "prompts": {
+    "hash": "d5339c4b45ca",
+    "parts": {
+      "role": "1bb930a8584c",
+      "goal": "d8c77c267220",
+      "backstory": "41ef243276e8",
+      "task": "d36edd65349f",
+      "rubric_with_utility": "69c9d19c35a6",
+      "rubric_without_utility": "763495cc97ea",
+      "output_with_utility": "6e231729c857",
+      "output_without_utility": "c74121ce969a",
+      "domain_context": "30f4c467ee6e"
+    }
+  },
+  "tools": {
+    "hash": "022fdd9e7b68",
+    "tools": {
+      "get_model_score_distribution": {
+        "group": "history",
+        "hash": "6b8c0aa54838"
+      },
+      "get_feature_distribution": {
+        "group": "history",
+        "hash": "c10450102949"
+      },
+      "get_shap_explanation": {
+        "group": "shap",
+        "hash": "57ddd2aeb4d2"
+      },
+      "get_counterfactual_explanation": {
+        "group": "counterfactual",
+        "hash": "a6bb5d976d17"
+      },
+      "get_ice_explanation": {
+        "group": "ice",
+        "hash": "7277b8e61d97"
+      },
+      "get_lime_explanation": {
+        "group": "lime",
+        "hash": "3ef1874b5263"
+      },
+      "get_anchors_explanation": {
+        "group": "anchors",
+        "hash": "c6bb60145fd6"
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.3",
+    "packages": {
+      "crewai": "1.15.21",
+      "pydantic": "2.12.5",
+      "pandas": "2.2.2"
+    }
+  },
+  "version_id": "52d1ea471ee9"
+}

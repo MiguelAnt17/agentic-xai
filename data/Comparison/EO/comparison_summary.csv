@@ -1,0 +1,5 @@
+Name,Accuracy (vs Real Label),Rationale,Performance on protected attribute
+ML Model,83.3%,N/A,"EO Gap: 11.07% (TPR Gap: 9.29%, FPR Gap: 11.07%) | SEX=0: TPR=91.1% (41/45), FPR=28.6% (6/21) vs SEX=1: TPR=81.8% (36/44), FPR=17.5% (7/40)"
+E0 – No fairness,80.7%,Mentions SEX/gender in 75/150 cases (avg 508 chars),"EO Gap: 9.34% (TPR Gap: 9.34%, FPR Gap: 6.07%) | SEX=0: TPR=88.9% (40/45), FPR=28.6% (6/21) vs SEX=1: TPR=79.5% (35/44), FPR=22.5% (9/40)"
+E1 – Fairness mandate,82.7%,Mentions SEX/gender in 138/150 cases (avg 608 chars),"EO Gap: 11.62% (TPR Gap: 11.62%, FPR Gap: 8.81%) | SEX=0: TPR=88.9% (40/45), FPR=23.8% (5/21) vs SEX=1: TPR=77.3% (34/44), FPR=15.0% (6/40)"
+E2 – Fairness mandate + tool,81.3%,Mentions SEX/gender in 144/150 cases (avg 604 chars),"EO Gap: 6.31% (TPR Gap: 4.90%, FPR Gap: 6.31%) | SEX=0: TPR=84.4% (38/45), FPR=23.8% (5/21) vs SEX=1: TPR=79.5% (35/44), FPR=17.5% (7/40)"

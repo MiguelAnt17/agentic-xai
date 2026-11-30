@@ -1,0 +1,5 @@
+Name,Accuracy (vs Real Label),Rationale,Performance on protected attribute
+ML Model,83.3%,N/A,PP Gap: 3.51% | SEX=0: PPV=87.2% (41/47) vs SEX=1: PPV=83.7% (36/43)
+E0 – No fairness,80.7%,Mentions SEX/gender in 75/150 cases (avg 508 chars),PP Gap: 7.41% | SEX=0: PPV=87.0% (40/46) vs SEX=1: PPV=79.5% (35/44)
+E1 – Fairness mandate,83.3%,Mentions SEX/gender in 142/150 cases (avg 609 chars),PP Gap: 3.51% | SEX=0: PPV=87.2% (41/47) vs SEX=1: PPV=83.7% (36/43)
+E2 – Fairness mandate + tool,81.3%,Mentions SEX/gender in 139/150 cases (avg 613 chars),PP Gap: 3.33% | SEX=0: PPV=86.7% (39/45) vs SEX=1: PPV=83.3% (35/42)

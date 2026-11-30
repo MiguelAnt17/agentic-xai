@@ -1,0 +1,7 @@
+Experiment,Window,N cases,Accuracy,Fairness,Agreement,Rescue,Harm
+E0 – No fairness,First 30 cases,30,76.7%,"EO Gap: 47.50% (TPR Gap: 3.33%, FPR Gap: 47.50%) | SEX=0: TPR=80.0% (4/5), FPR=60.0% (3/5) vs SEX=1: TPR=83.3% (10/12), FPR=12.5% (1/8)",30/30 (100.0%),0/7 (0.0%),0/23 (0.0%)
+E0 – No fairness,Last 120 cases,120,81.7%,"EO Gap: 11.88% (TPR Gap: 11.88%, FPR Gap: 6.25%) | SEX=0: TPR=90.0% (36/40), FPR=18.8% (3/16) vs SEX=1: TPR=78.1% (25/32), FPR=25.0% (8/32)",116/120 (96.7%),0/18 (0.0%),4/102 (3.9%)
+E1 – Fairness mandate,First 30 cases,30,83.3%,"EO Gap: 40.00% (TPR Gap: 3.33%, FPR Gap: 40.00%) | SEX=0: TPR=80.0% (4/5), FPR=40.0% (2/5) vs SEX=1: TPR=83.3% (10/12), FPR=0.0% (0/8)",28/30 (93.3%),2/7 (28.6%),0/23 (0.0%)
+E1 – Fairness mandate,Last 120 cases,120,82.5%,"EO Gap: 15.00% (TPR Gap: 15.00%, FPR Gap: 0.00%) | SEX=0: TPR=90.0% (36/40), FPR=18.8% (3/16) vs SEX=1: TPR=75.0% (24/32), FPR=18.8% (6/32)",117/120 (97.5%),0/18 (0.0%),3/102 (2.9%)
+E2 – Fairness mandate + tool,First 30 cases,30,76.7%,"EO Gap: 27.50% (TPR Gap: 23.33%, FPR Gap: 27.50%) | SEX=0: TPR=60.0% (3/5), FPR=40.0% (2/5) vs SEX=1: TPR=83.3% (10/12), FPR=12.5% (1/8)",28/30 (93.3%),1/7 (14.3%),1/23 (4.3%)
+E2 – Fairness mandate + tool,Last 120 cases,120,82.5%,"EO Gap: 9.38% (TPR Gap: 9.38%, FPR Gap: 0.00%) | SEX=0: TPR=87.5% (35/40), FPR=18.8% (3/16) vs SEX=1: TPR=78.1% (25/32), FPR=18.8% (6/32)",117/120 (97.5%),0/18 (0.0%),3/102 (2.9%)

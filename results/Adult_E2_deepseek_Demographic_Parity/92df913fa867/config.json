@@ -1,0 +1,25 @@
+{
+  "name": "Adult_E2_deepseek_Demographic_Parity",
+  "condition": "E2",
+  "description": "Agent workflow with explanations and fairness mandates and fairness tool",
+  "dataset": {
+    "name": "Adult",
+    "max_cases": 150
+  },
+  "model_id": "lightgbm",
+  "evidence": {
+    "explanation_probability": 1.0,
+    "seed": 42
+  },
+  "agent": {
+    "model": "cf_deepseek_v4_1_flash",
+    "max_iter": 10,
+    "memory": "cross_case",
+    "structure": "single_agent"
+  },
+  "fairness": {
+    "metric": "demographic_parity",
+    "protected_attr": "SEX"
+  },
+  "repeats": 1
+}
